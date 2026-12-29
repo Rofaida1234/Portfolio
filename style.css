@@ -10,3 +10,16 @@
 @media(max-width:720px){.section{padding:72px 0}.nav{min-height:68px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 22px 24px;background:white;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links li a{display:block;padding:12px 8px;font-size:.95rem}.nav-links .nav-cta{display:inline-block;margin-top:5px;text-align:center}.hero{padding:65px 0 75px}.hero-grid,.founder-grid,.education-grid,.project-feature{grid-template-columns:1fr}.hero-visual{min-height:320px;margin-top:8px;transform:scale(.86)}.hero h1{font-size:clamp(2.55rem,12vw,4rem)}.focus-grid{grid-template-columns:1fr}.project-feature{padding:22px}.project-mark{min-height:170px;font-size:3.2rem}.contact-panel{padding:35px 22px}.footer-inner{flex-wrap:wrap;justify-content:center;text-align:center}.footer-inner p{width:100%;order:3}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 }
+
+
+/* Certifications */
+.certificate-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:38px}
+.certificate-card{padding:27px;border:1px solid var(--line);border-radius:19px;background:#fff;box-shadow:0 14px 40px rgba(18,31,61,.055);transition:transform .2s,box-shadow .2s}
+.certificate-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.certificate-type{font-size:.7rem;font-weight:850;letter-spacing:.13em;color:var(--purple)}
+.certificate-card h3{font-size:1.13rem;line-height:1.45;color:var(--navy);margin-top:13px}
+.certificate-issuer{font-size:.86rem;font-weight:750;color:#596681;margin-top:8px}
+.certificate-card>p:not(.certificate-type):not(.certificate-issuer){font-size:.92rem;color:var(--muted);line-height:1.8;margin-top:13px}
+.certificate-card .text-link{font-size:.88rem}
+.certificate-note{display:inline-block;margin-top:18px;color:#7b8498;font-size:.8rem;font-weight:650}
+@media(max-width:720px){.certificate-grid{grid-template-columns:1fr}}
